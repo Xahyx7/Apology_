@@ -1,11 +1,12 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aafia 💖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
-
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
@@ -46,7 +47,6 @@
     text-align: center;
   }
 
-  /* PETALS */
   .petal {
     position: fixed;
     font-size: 20px;
@@ -61,11 +61,7 @@
     100% { transform: translateY(110vh) rotate(720deg); opacity: 0.3; }
   }
 
-  /* HEADER */
-  .header-glow {
-    padding: 36px 20px 20px;
-    position: relative;
-  }
+  .header-glow { padding: 36px 20px 20px; position: relative; }
 
   .to-label {
     font-family: 'Dancing Script', cursive;
@@ -88,7 +84,6 @@
     line-height: 1.1;
     opacity: 0;
     animation: fadeUp 1s 0.5s forwards;
-    text-shadow: none;
   }
 
   .nicknames {
@@ -149,7 +144,6 @@
     to { opacity: 1; transform: translateY(0); }
   }
 
-  /* HEART */
   .heart-wrapper {
     margin: 30px auto 24px;
     position: relative;
@@ -190,7 +184,6 @@
     text-align: center;
   }
 
-  /* SORRY COUNTER */
   .sorry-counter {
     font-family: 'Dancing Script', cursive;
     font-size: 52px;
@@ -208,7 +201,6 @@
     margin-bottom: 24px;
   }
 
-  /* APOLOGY CARD */
   .apology-card {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(255, 160, 210, 0.25);
@@ -241,10 +233,7 @@
     padding-left: 8px;
   }
 
-  .apology-text strong {
-    color: #ff9de2;
-    font-weight: 500;
-  }
+  .apology-text strong { color: #ff9de2; font-weight: 500; }
 
   .sign-off {
     margin-top: 20px;
@@ -254,7 +243,6 @@
     text-align: right;
   }
 
-  /* INTERACTIVE SECTION */
   .section-title {
     font-family: 'Dancing Script', cursive;
     font-size: 30px;
@@ -264,7 +252,6 @@
     animation: fadeUp 0.8s 1.7s forwards;
   }
 
-  /* REASON CARDS */
   .reasons-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -294,13 +281,7 @@
   }
 
   .reason-icon { font-size: 30px; margin-bottom: 8px; display: block; }
-
-  .reason-title {
-    font-size: 13px;
-    font-weight: 500;
-    color: #ffd1f0;
-    margin-bottom: 4px;
-  }
+  .reason-title { font-size: 13px; font-weight: 500; color: #ffd1f0; margin-bottom: 4px; }
 
   .reason-desc {
     font-size: 11px;
@@ -312,12 +293,8 @@
     opacity: 0;
   }
 
-  .reason-card.active .reason-desc {
-    max-height: 100px;
-    opacity: 1;
-  }
+  .reason-card.active .reason-desc { max-height: 100px; opacity: 1; }
 
-  /* PROMISE METER */
   .promise-section {
     background: rgba(255,255,255,0.04);
     border: 1px solid rgba(200,140,220,0.2);
@@ -328,13 +305,7 @@
     animation: fadeUp 0.8s 2.1s forwards;
   }
 
-  .promise-label {
-    font-size: 14px;
-    color: #c8a0e8;
-    margin-bottom: 6px;
-    font-weight: 500;
-    text-align: left;
-  }
+  .promise-label { font-size: 14px; color: #c8a0e8; margin-bottom: 6px; font-weight: 500; text-align: left; }
 
   .promise-track {
     background: rgba(255,255,255,0.08);
@@ -365,10 +336,7 @@
     animation: shimmer 1.5s ease-in-out infinite;
   }
 
-  @keyframes shimmer {
-    0%, 100% { opacity: 0; }
-    50% { opacity: 1; }
-  }
+  @keyframes shimmer { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
 
   .promise-pct {
     position: absolute;
@@ -380,7 +348,6 @@
     transition: right 1.5s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  /* SORRY BUTTON */
   .sorry-btn {
     display: inline-flex;
     align-items: center;
@@ -415,28 +382,12 @@
   }
 
   .sorry-btn:hover::before { opacity: 1; }
-
-  .sorry-btn:hover {
-    transform: scale(1.05) translateY(-2px);
-    box-shadow: 0 12px 40px rgba(255, 77, 148, 0.7);
-  }
-
+  .sorry-btn:hover { transform: scale(1.05) translateY(-2px); box-shadow: 0 12px 40px rgba(255, 77, 148, 0.7); }
   .sorry-btn:active { transform: scale(0.97); }
 
-  /* MINI GAMES */
-  .mini-game-section {
-    margin-top: 20px;
-    opacity: 0;
-    animation: fadeUp 0.8s 2.6s forwards;
-  }
+  .mini-game-section { margin-top: 20px; opacity: 0; animation: fadeUp 0.8s 2.6s forwards; }
 
-  .game-tabs {
-    display: flex;
-    gap: 8px;
-    justify-content: center;
-    margin-bottom: 16px;
-    flex-wrap: wrap;
-  }
+  .game-tabs { display: flex; gap: 8px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap; }
 
   .tab-btn {
     background: rgba(255,255,255,0.06);
@@ -450,16 +401,11 @@
     transition: all 0.3s;
   }
 
-  .tab-btn.active, .tab-btn:hover {
-    background: rgba(255, 80, 160, 0.2);
-    border-color: #ff6eb4;
-    color: #ffd1f0;
-  }
+  .tab-btn.active, .tab-btn:hover { background: rgba(255, 80, 160, 0.2); border-color: #ff6eb4; color: #ffd1f0; }
 
   .game-panel { display: none; }
   .game-panel.active { display: block; }
 
-  /* LOVE LETTERS */
   .letter-box {
     background: rgba(255,255,255,0.04);
     border: 1px solid rgba(200,140,220,0.2);
@@ -497,12 +443,8 @@
     margin-top: 12px;
   }
 
-  .gen-btn:hover {
-    background: rgba(255, 80, 160, 0.35);
-    transform: scale(1.04);
-  }
+  .gen-btn:hover { background: rgba(255, 80, 160, 0.35); transform: scale(1.04); }
 
-  /* EMOJI PICKER */
   .emoji-picker {
     display: flex;
     flex-wrap: wrap;
@@ -527,21 +469,10 @@
     justify-content: center;
   }
 
-  .emo-btn:hover {
-    transform: scale(1.2) rotate(-5deg);
-    background: rgba(255, 80, 160, 0.25);
-    border-color: #ff6eb4;
-  }
+  .emo-btn:hover { transform: scale(1.2) rotate(-5deg); background: rgba(255, 80, 160, 0.25); border-color: #ff6eb4; }
 
-  .emoji-display {
-    text-align: center;
-    font-size: 36px;
-    min-height: 50px;
-    margin-top: 12px;
-    transition: all 0.4s;
-  }
+  .emoji-display { text-align: center; font-size: 36px; min-height: 50px; margin-top: 12px; transition: all 0.4s; }
 
-  /* FLOATING HEARTS */
   .float-heart {
     position: fixed;
     pointer-events: none;
@@ -555,21 +486,9 @@
     100% { opacity: 0; transform: translateY(-200px) scale(0.5); }
   }
 
-  /* FOOTER */
-  .footer {
-    margin-top: 40px;
-    padding: 24px;
-    opacity: 0;
-    animation: fadeUp 0.8s 3s forwards;
-  }
+  .footer { margin-top: 40px; padding: 24px; opacity: 0; animation: fadeUp 0.8s 3s forwards; }
+  .footer-text { font-family: 'Dancing Script', cursive; font-size: 20px; color: rgba(255, 200, 240, 0.6); }
 
-  .footer-text {
-    font-family: 'Dancing Script', cursive;
-    font-size: 20px;
-    color: rgba(255, 200, 240, 0.6);
-  }
-
-  /* SPARKLES */
   .sparkle {
     position: fixed;
     pointer-events: none;
@@ -584,7 +503,6 @@
     100% { opacity: 0; transform: scale(1) translate(var(--tx), var(--ty)); }
   }
 
-  /* POPUP */
   .popup-overlay {
     position: fixed;
     inset: 0;
@@ -599,10 +517,7 @@
     backdrop-filter: blur(4px);
   }
 
-  .popup-overlay.show {
-    opacity: 1;
-    pointer-events: all;
-  }
+  .popup-overlay.show { opacity: 1; pointer-events: all; }
 
   .popup-box {
     background: linear-gradient(135deg, #1e0a3c, #2d1a5e);
@@ -617,25 +532,11 @@
     position: relative;
   }
 
-  .popup-overlay.show .popup-box {
-    transform: scale(1);
-  }
+  .popup-overlay.show .popup-box { transform: scale(1); }
 
   .popup-emoji { font-size: 60px; margin-bottom: 16px; display: block; }
-
-  .popup-title {
-    font-family: 'Dancing Script', cursive;
-    font-size: 34px;
-    color: #ff9de2;
-    margin-bottom: 12px;
-  }
-
-  .popup-msg {
-    font-size: 15px;
-    color: rgba(255,255,255,0.75);
-    line-height: 1.6;
-    margin-bottom: 24px;
-  }
+  .popup-title { font-family: 'Dancing Script', cursive; font-size: 34px; color: #ff9de2; margin-bottom: 12px; }
+  .popup-msg { font-size: 15px; color: rgba(255,255,255,0.75); line-height: 1.6; margin-bottom: 24px; }
 
   .popup-close {
     background: linear-gradient(135deg, #ff4d94, #c75bca);
@@ -651,15 +552,15 @@
 
   .popup-close:hover { transform: scale(1.06); }
 
-  /* RESPONSIVE */
   @media (max-width: 420px) {
     .name-main { font-size: 44px; }
     .reasons-grid { grid-template-columns: 1fr; }
     .sorry-btn { padding: 15px 32px; font-size: 16px; }
   }
 </style>
+</head>
+<body>
 
-<!-- Stars Background -->
 <div class="stars-bg" id="starsBg"></div>
 
 <div class="popup-overlay" id="popup">
@@ -682,7 +583,6 @@
     </div>
   </div>
 
-  <!-- Beating Heart -->
   <div class="heart-wrapper" onclick="heartClick(this)">
     <svg class="heart-svg" viewBox="0 0 100 95" xmlns="http://www.w3.org/2000/svg">
       <defs>
@@ -697,11 +597,9 @@
     <div class="heart-hint">tap the heart 💗</div>
   </div>
 
-  <!-- Sorry Counter -->
   <div class="sorry-counter" id="sorryCounter">I'm Sorry</div>
   <div class="sorry-sub" id="sorrySub">click the button below to send your sorrys</div>
 
-  <!-- Apology Letter -->
   <div class="apology-card">
     <div class="apology-text">
       My dearest <strong>Aafia</strong>, my <strong>Golu Molu</strong>, my <strong>Wifiee</strong> — 💕<br><br>
@@ -711,21 +609,16 @@
     <div class="sign-off">Yours always, forever 🩷</div>
   </div>
 
-  <!-- Promise Meters -->
   <div class="promise-section">
     <div style="font-family: 'Dancing Script', cursive; font-size: 22px; color: #f0a0c8; margin-bottom: 18px;">My Promises to You</div>
-
     <div class="promise-label">💖 To never repeat this mistake</div>
     <div class="promise-track"><div class="promise-fill" id="p1"><span class="promise-pct" id="p1t">0%</span></div></div>
-
     <div class="promise-label">🌸 To always make you smile</div>
     <div class="promise-track"><div class="promise-fill" id="p2"><span class="promise-pct" id="p2t">0%</span></div></div>
-
     <div class="promise-label">✨ To love you more every day</div>
     <div class="promise-track"><div class="promise-fill" id="p3"><span class="promise-pct" id="p3t">0%</span></div></div>
   </div>
 
-  <!-- Reasons I Love You -->
   <div class="section-title">Why You're My Whole World 🌙</div>
 
   <div class="reasons-grid">
@@ -751,29 +644,24 @@
     </div>
   </div>
 
-  <!-- Big Sorry Button -->
   <button class="sorry-btn" onclick="sendSorry(event)">
     💌 Send my Sorrys to Aafia
   </button>
 
-  <!-- Mini Games Section -->
   <div class="mini-game-section">
     <div class="section-title">A little something for you 🎀</div>
-
     <div class="game-tabs">
       <button class="tab-btn active" onclick="switchTab('letters', this)">💌 Love Notes</button>
       <button class="tab-btn" onclick="switchTab('emojis', this)">🎁 Emoji Hugs</button>
     </div>
-
     <div class="game-panel active" id="tab-letters">
       <div class="letter-box">
         <div class="letter-display" id="letterDisplay">Click below to reveal a love note 💕</div>
         <button class="gen-btn" onclick="genLetter()">✨ New Love Note</button>
       </div>
     </div>
-
     <div class="game-panel" id="tab-emojis">
-      <div class="emoji-picker" id="emojiPicker">
+      <div class="emoji-picker">
         <button class="emo-btn" onclick="sendEmoji('🌸')">🌸</button>
         <button class="emo-btn" onclick="sendEmoji('💕')">💕</button>
         <button class="emo-btn" onclick="sendEmoji('🥺')">🥺</button>
@@ -819,7 +707,6 @@
     "I'm sorry, and I love you, more than all the stars. 🌟💖"
   ];
 
-  // Stars
   const starsBg = document.getElementById('starsBg');
   for (let i = 0; i < 80; i++) {
     const star = document.createElement('div');
@@ -829,7 +716,6 @@
     starsBg.appendChild(star);
   }
 
-  // Petals
   function spawnPetal() {
     const petals = ['🌸','🌺','🌷','💮'];
     const p = document.createElement('div');
@@ -844,12 +730,10 @@
   }
   setInterval(spawnPetal, 700);
 
-  // Show popup after delay
   setTimeout(() => {
     document.getElementById('popup').classList.add('show');
   }, 1200);
 
-  // Promise bars
   setTimeout(() => {
     const promises = [
       {id:'p1', txt:'p1t', val: 100},
@@ -876,10 +760,8 @@
     counter.style.transform = 'scale(1.2)';
     counter.textContent = msg;
     setTimeout(() => counter.style.transform = 'scale(1)', 200);
-
     document.getElementById('sorrySub').textContent = `${sorryCount} sorry${sorryCount > 1 ? 's' : ''} sent 💕`;
 
-    // Floating hearts
     for (let i = 0; i < 8; i++) {
       setTimeout(() => {
         const heart = document.createElement('div');
@@ -893,7 +775,6 @@
       }, i * 80);
     }
 
-    // Sparkles
     const colors = ['#ff6eb4','#c792ea','#79e8d8','#ffd1f0'];
     for (let i = 0; i < 12; i++) {
       const sp = document.createElement('div');
@@ -908,13 +789,10 @@
       document.body.appendChild(sp);
       setTimeout(() => sp.remove(), 800);
     }
-
-    // Petal burst
     for (let j = 0; j < 5; j++) spawnPetal();
   }
 
   function heartClick(el) {
-    const colors = ['#ff6eb4','#ff9de2','#c792ea','#79e8d8'];
     for (let i = 0; i < 10; i++) {
       const h = document.createElement('div');
       h.className = 'float-heart';
@@ -934,9 +812,7 @@
     setTimeout(() => el.classList.remove('pop'), 700);
   }
 
-  function toggleReason(el) {
-    el.classList.toggle('active');
-  }
+  function toggleReason(el) { el.classList.toggle('active'); }
 
   function switchTab(name, btn) {
     document.querySelectorAll('.game-panel').forEach(p => p.classList.remove('active'));
@@ -982,7 +858,6 @@
       display.style.transform = 'scale(1)';
     }, 200);
 
-    // Float the emoji
     const floater = document.createElement('div');
     floater.className = 'float-heart';
     floater.textContent = emoji;
@@ -993,6 +868,7 @@
     setTimeout(() => floater.remove(), 2000);
   }
 
-  // Initial letter
   setTimeout(genLetter, 3200);
 </script>
+</body>
+</html>
